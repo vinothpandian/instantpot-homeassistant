@@ -1,0 +1,23 @@
+{
+  "device_id": "pot-device-001",
+  "state": "kitchenos:DeviceState:Running",
+  "capability": {
+    "reference_capability_id": "kitchenos:InstantBrands:PressureCook",
+    "state": {
+      "name": "Pressure Cook",
+      "text": "Pressure Cook",
+      "progress": {
+        "remaining_seconds": 720
+      },
+      "settings": [
+        {
+          "reference_setting_id": "kitchenos:InstantBrands:PressureSetting",
+          "value": {
+            "type": "nominal",
+            "reference_value_id": "kitchenos:InstantBrands:PressureHigh"
+          }
+        }
+      ]
+    }
+  }
+}

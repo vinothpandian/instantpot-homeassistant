@@ -1,0 +1,16 @@
+[project]
+name = "instantpot-homeassistant"
+version = "0.1.0"
+description = "Home Assistant custom integration for WiFi Instant Pots (Instant Connect)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.14.2"
+
+[dependency-groups]
+dev = ["pytest-homeassistant-custom-component", "ruff"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["."]

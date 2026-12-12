@@ -1,0 +1,13 @@
+{
+  "domain": "instantpot",
+  "name": "Instant Pot (Instant Connect)",
+  "codeowners": ["@vinothpandian"],
+  "config_flow": true,
+  "documentation": "https://github.com/vinothpandian/instantpot-homeassistant",
+  "integration_type": "hub",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/vinothpandian/instantpot-homeassistant/issues",
+  "loggers": ["custom_components.instantpot"],
+  "requirements": [],
+  "version": "0.1.0"
+}

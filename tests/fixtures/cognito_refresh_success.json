@@ -1,0 +1,8 @@
+{
+  "AuthenticationResult": {
+    "AccessToken": "mock-access-token-2",
+    "ExpiresIn": 3600,
+    "IdToken": "mock-id-token-2",
+    "TokenType": "Bearer"
+  }
+}

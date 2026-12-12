@@ -1,0 +1,7 @@
+cancel:
+  fields:
+    device_id:
+      required: true
+      selector:
+        device:
+          integration: instantpot

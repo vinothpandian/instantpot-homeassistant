@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Instant Pot (Instant Connect)",
+        "description": "Sign in with your Instant Connect app credentials.",
+        "data": { "username": "Email", "password": "Password" }
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "description": "The saved password no longer works.",
+        "data": { "password": "Password" }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid email or password.",
+      "cannot_connect": "Could not reach the Instant Connect cloud.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "Account already configured.",
+      "no_devices": "No WiFi cookers found for this account.",
+      "reauth_successful": "Signed in again."
+    }
+  },
+  "entity": {
+    "button": { "cancel": { "name": "Cancel" } },
+    "sensor": {
+      "state": {
+        "name": "State",
+        "state": {
+          "idle": "Idle",
+          "preheating": "Preheating",
+          "cooking": "Cooking",
+          "keep_warm": "Keep warm",
+          "done": "Done",
+          "unknown": "Unknown"
+        }
+      },
+      "program": { "name": "Program" },
+      "time_remaining": { "name": "Time remaining" },
+      "pressure": { "name": "Target pressure" }
+    }
+  },
+  "services": {
+    "cancel": {
+      "name": "Cancel",
+      "description": "Cancel the active program.",
+      "fields": {
+        "device_id": { "name": "Cooker", "description": "The cooker to stop." }
+      }
+    }
+  }
+}

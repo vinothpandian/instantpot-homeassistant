@@ -1,0 +1,11 @@
+{
+  "devices": [
+    {
+      "device_id": "pot-device-001",
+      "appliance": {
+        "id": "kitchenos:InstantBrands:InstantPotProPlus",
+        "name": "Kitchen Instant Pot"
+      }
+    }
+  ]
+}
